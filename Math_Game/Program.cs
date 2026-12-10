@@ -16,13 +16,13 @@ while (playGame) {
             addition();
             break;
         case "2":
-            Console.WriteLine("You chose Subtraction!");
+            subraction();
             break;
         case "3":
-            Console.WriteLine("You chose Multiplication!");
+            multiplication();
             break;
         case "4":
-            Console.WriteLine("You chose Division!");
+            division();
             break;
         case "5":
             Console.WriteLine("Thank you for playing! Goodbye!");
@@ -61,6 +61,70 @@ void addition()
     Console.Write("Answer: ");
     int userAnswer = Convert.ToInt32(Console.ReadLine().Trim());
     
+    if (userAnswer == correctAnswer)
+    {
+        Console.WriteLine("Correct!");
+        totalPoints++;
+    }
+    else
+    {
+        Console.WriteLine($"Incorrect! The correct answer is {correctAnswer}");
+    }
+}
+
+void subraction()
+{
+    int num1 = Random.Shared.Next(1, 101);
+    int num2 = Random.Shared.Next(1, 101);
+    int correctAnswer = num1 - num2;
+
+    Console.WriteLine($"{num1} - {num2} = ?");
+    Console.Write("Answer: ");
+    int userAnswer = Convert.ToInt32(Console.ReadLine().Trim());
+
+    if (userAnswer == correctAnswer)
+    {
+        Console.WriteLine("Correct!");
+        totalPoints++;
+    }
+    else
+    {
+        Console.WriteLine($"Incorrect! The correct answer is {correctAnswer}");
+    }
+}
+
+void multiplication()
+{
+    int num1 = Random.Shared.Next(1, 101);
+    int num2 = Random.Shared.Next(1, 101);
+    int correctAnswer = num1 * num2;
+
+    Console.WriteLine($"{num1} * {num2} = ?");
+    Console.Write("Answer: ");
+    int userAnswer = Convert.ToInt32(Console.ReadLine().Trim());
+
+    if (userAnswer == correctAnswer)
+    {
+        Console.WriteLine("Correct!");
+        totalPoints++;
+    }
+    else
+    {
+        Console.WriteLine($"Incorrect! The correct answer is {correctAnswer}");
+    }
+}
+
+void division()
+{
+    int num1 = Random.Shared.Next(1, 11);
+    int num2 = Random.Shared.Next(1, 11);
+    int dividend = num1 * num2;
+    int correctAnswer = dividend / num2;
+
+    Console.WriteLine($"{dividend} / {num2} = ?");
+    Console.Write("Answer: ");
+    int userAnswer = Convert.ToInt32(Console.ReadLine().Trim());
+
     if (userAnswer == correctAnswer)
     {
         Console.WriteLine("Correct!");
