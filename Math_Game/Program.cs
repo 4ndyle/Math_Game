@@ -7,7 +7,7 @@ Console.WriteLine("==============================");
 MathEngine mathEngine = new MathEngine();
 
 while (mathEngine.isRunning()) {
-    string userChoice = mathEngine.selectOption();
+    string userChoice = mathEngine.selectOperation();
 
     mathEngine.playGame(userChoice);
 }
